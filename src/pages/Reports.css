@@ -1,0 +1,36 @@
+.reports-page {
+  padding: 30px;
+}
+
+.reports-page h1 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+.report-card {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.report-card p {
+  margin: 10px 0;
+}
+
+.report-card button {
+  margin-top: 20px;
+  padding: 12px 20px;
+
+  background: #10b981;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+}

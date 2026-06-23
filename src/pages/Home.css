@@ -1,0 +1,70 @@
+.home {
+  min-height: 90vh;
+  background: linear-gradient(135deg,#eff6ff,#dbeafe);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 50px;
+  color: #2563eb;
+}
+
+.tagline {
+  font-size: 24px;
+  font-weight: bold;
+  color: #06b6d4;
+}
+
+.description {
+  margin: 20px 0;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-btn {
+  background: #2563eb;
+}
+
+.register-btn {
+  background: #10b981;
+}
+
+.quote {
+  margin-top: 25px;
+  font-style: italic;
+}
+
+.hero-image img {
+  width: 450px;
+  max-width: 100%;
+}
