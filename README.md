@@ -1,16 +1,49 @@
-# React + Vite
+# AI Medical Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI Medical Assistant is a healthcare web application developed by **Dadipeta Mahammad Naveed** using React.js, Node.js, and Express.js.
 
-Currently, two official plugins are available:
+## Author
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Dadipeta Mahammad Naveed**
 
-## React Compiler
+Bioinformatics Engineering Student
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+GitHub: https://github.com/naveeddadipeta12-bit
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- User Registration and Login
+- AI Medical Consultation
+- Symptom Analysis
+- Medicine Suggestions
+- Diet Recommendations
+- Fitness Guidance
+- Consultation History
+- Medical Reports
+
+## Technologies Used
+
+### Frontend
+- React.js
+- CSS
+- JavaScript
+
+### Backend
+- Node.js
+- Express.js
+
+## Project Description
+
+This project provides an interactive healthcare platform where users can register, log in, enter symptoms, and receive AI-generated health guidance including possible conditions, medicine suggestions, diet plans, fitness recommendations, consultation history, and medical reports.
+
+## Future Enhancements
+
+- Gemini AI Integration
+- MongoDB Database
+- PDF Report Generation
+- Doctor Appointment Booking
+- Lab Test Integration
+
+## Disclaimer
+
+This application is developed for educational purposes only and should not replace professional medical advice.
